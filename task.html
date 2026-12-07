@@ -8,23 +8,45 @@
   body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;background:#f7f7f5;color:#111}
   .wrap{max-width:680px;margin:0 auto;padding:24px 16px 40px}
   h1{font-size:24px;margin:8px 0 4px}
+  h2{font-size:18px;margin:28px 0 8px;border-left:4px solid #1e5a8c;padding-left:8px}
   .sub{color:#555;font-size:14px;margin:0 0 16px}
+  p,li{font-size:14px;line-height:1.8}
   .app{display:flex;justify-content:center}
   iframe{width:100%;max-width:460px;height:820px;border:0;border-radius:12px;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.12)}
   .note{color:#666;font-size:12px;margin-top:14px;line-height:1.7}
   .back{margin-top:20px;font-size:14px}
   a{color:#0b57d0}
+  dt{font-weight:bold;margin-top:10px;font-size:14px}
+  dd{margin:2px 0 0 0;font-size:14px;line-height:1.8}
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>図で見るタスクのこなし方</h1>
   <p class="sub">短期プロジェクトの遅れを、色と3本の線で読む ― アプリ版</p>
+  <p>仕事の遅れを、起きる前に見つけるためのアプリです。タスク（仕事の単位）を登録すると、「今日やるべきこと」「どこが遅れているか」「納期が何日ずれるか」が、4つの画面で分かります。最初は見本の案件「LP公開」が入っています。そのまま触って、試すことができます。</p>
   <div class="app">
     <iframe src="task-app.html" title="図で見るタスクのこなし方" loading="lazy"></iframe>
   </div>
+
+  <h2>使い方 ― 4つの画面</h2>
+  <dl>
+    <dt>今日やる</dt>
+    <dd>今日やるべきことが、危ない順に上から並びます。遅れの件数、全体がずれる日数、終わった割合も、ひと目で分かります。毎朝、まずこの画面を開いてください。</dd>
+    <dt>遅れとずれ</dt>
+    <dd>タスクのつながり（矢印）と、それぞれの「余裕」（遅れてよい日数）が分かります。余裕が0日のタスクは、遅れると納期がそのままずれます。余裕のあるタスクは、横で進められます。</dd>
+    <dt>注意点</dt>
+    <dd>危なさの度合いを、3本の線（緑・橙・赤）で示します。遅れの原因がどこにあるかも分かります。遅れがある日に見る画面です。</dd>
+    <dt>実績</dt>
+    <dd>終わったタスクや、実際にかかった日数を記録します。記録は「今日やる」と「遅れとずれ」に反映され、遅れの出方が変わります。</dd>
+  </dl>
+
+  <h2>自分の仕事で使うには</h2>
+  <p>「タスクを追加」から、仕事の名前、かかる日数、前に終わらせる仕事（依存）、締切を入れてください。案件が変わったら、プロジェクトを切り替えます。数週間から数か月で終わる仕事に向いています。</p>
+  <p>毎朝の使い方は簡単です。まず「今日やる」を開く。遅れがある日だけ、「遅れとずれ」と「注意点」も見る。それだけです。</p>
+
   <p class="note">入力したタスクは、お使いのブラウザの中にだけ保存されます。サーバーには送信されません。<br>
-  解説はKindle書籍『図で見るタスクのこなし方 ―スマホの画面と解説―』をご覧ください。</p>
+  画面の読み方の詳しい解説は、Kindle書籍『図で見るタスクのこなし方 ―スマホの画面と解説―』をご覧ください。</p>
   <p class="back"><a href="https://c4model.org/">← C4モデル研究会® トップへ戻る</a></p>
 </div>
 </body>

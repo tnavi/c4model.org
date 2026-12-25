@@ -1771,6 +1771,12 @@ const observer = new IntersectionObserver(
 );
 document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
+/* ── Open at #concept by default ── */
+if (!window.location.hash) {
+  history.replaceState(null, '', '#concept');
+  document.getElementById('concept')?.scrollIntoView();
+}
+
 /* ── Nav shrink ── */
 const nav = document.getElementById('main-nav');
 window.addEventListener('scroll', () => {
